@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="lab_dobrodii_aa_42" type="mission_ap" name="mission_ap" output="screen">
+    <rosparam file="$(find lab_dobrodii_aa_42)/config/mission_ap.yaml" command="load" />
+  </node>
+</launch>
